@@ -1,0 +1,6 @@
+{
+  "name": "Tasawar Electric Store",
+  "description": "Complete 100% free offline electrical store POS, inventory, wire meter/foot/roll conversion, full accounting, Bluetooth thermal printer, and PDF management system by Tasawar Developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
